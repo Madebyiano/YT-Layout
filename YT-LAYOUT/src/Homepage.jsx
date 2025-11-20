@@ -1,11 +1,17 @@
-import './styles.css'
+import './styles.css';
+import beamIcon from './beam_icon.webp';
+import userImg from './user.jpg';
+import podcastBg from './podcast.jpg';
+import aiThumb from './ai.avif';
+import hqThumb from './hqdefault.avif';
+
 export function HomePage(){
     return(
         <div>
     <header>
         <div className="header">
             <div className="nav-left">
-                <img src="beam_icon.webp" className="logo-img" alt="Beamhub logo" />
+                <img src={beamIcon} className="logo-img" alt="Beamhub logo" />
             </div>
             
             <div className="nav-center">
@@ -29,14 +35,14 @@ export function HomePage(){
                 <button className="creator-btn" title="Become a content creator.">
                     Become a content creator.
                 </button>
-                <img src="user.jpg" className="user-icon" alt="User" />  
+                <img src={userImg} className="user-icon" alt="User" />  
             </div>
 
         </div>
     </header>
 
     <section className="content">
-        <img src="podcast.jpg" className="img-background" alt="Background" />
+        <img src={podcastBg} className="img-background" alt="Background" />
         <div className="podcast-player">
             <h2>AI Basics</h2>
             <iframe width="560" height="315" src="https://www.youtube.com/embed/nVyD6THcvDQ?si=4T1UYjPIvYhqfxiB" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
@@ -45,7 +51,7 @@ export function HomePage(){
 
     <section className="video-metadata">
         <div className="video-info">
-            <img src="user.jpg" alt="Creator image" className="creator-icon" />
+            <img src={userImg} alt="Creator image" className="creator-icon" />
             <div className="video-title">
                 <h2>AI Basics</h2>
                 <p>Jeff Su</p>
@@ -93,7 +99,7 @@ export function HomePage(){
             </div> 
 
             <div className="add-comment">
-                <img src="user.jpg" alt="User avatar" className="comment-avatar" />
+                <img src={userImg} alt="User avatar" className="comment-avatar" />
                 <div className="whole-comment-structure">
                     <div className="commenting-struct">
                         <input type="text" placeholder="Add a public comment..." className="comment-input" />
@@ -108,9 +114,8 @@ export function HomePage(){
             <hr />
             <br />
             
-         
             <div className="comment">
-                <img src="user.jpg" alt="User avatar" className="comment-avatar" />
+                <img src={userImg} alt="User avatar" className="comment-avatar" />
                 <div className="comment-content">
                     <div className="comment-header">
                         <p className="comment-author">@janedoe <span>• 22hrs ago</span> </p>
@@ -146,7 +151,7 @@ export function HomePage(){
                         <button className="view-replies">View replies</button>
 
                         <div className="reply">
-                            <img src="user.jpg" alt="User avatar" className="comment-avatar small" />
+                            <img src={userImg} alt="User avatar" className="comment-avatar small" />
                             <div className="comment-content">
                                 <div className="comment-header">
                                     <p className="comment-author">@johnsmith <span>• 5hrs ago</span></p>
@@ -169,7 +174,7 @@ export function HomePage(){
 
         <aside className="related-videos">
             <div className="related-card">
-                <img src="ai.avif" alt="Video 1 thumbnail" className="thumb" />
+                <img src={aiThumb} alt="Video 1 thumbnail" className="thumb" />
                 <div className="related-info">
                     <h4 className="related-title">Exploring AI Tools in 2025</h4>
                     <p className="related-meta">TechVerse</p>
@@ -178,7 +183,7 @@ export function HomePage(){
             </div>
 
             <div className="related-card">
-                <img src="hqdefault.avif" alt="Video 2 thumbnail" className="thumb" />
+                <img src={hqThumb} alt="Video 2 thumbnail" className="thumb" />
                 <div className="related-info">
                     <h4 className="related-title">Israel Mbonyi - Unkebuke</h4>
                     <p className="related-meta">Israel Mbonyi </p>
